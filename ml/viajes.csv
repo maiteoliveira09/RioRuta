@@ -1,0 +1,301 @@
+﻿origen,destino,tipo_embarcacion,sentido,temporada,distancia_km,duracion_horas
+iquitos,nauta,lancha,surcada,creciente,100.56,5.6
+iquitos,nauta,lancha,surcada,vaciante,99.1,6.5
+iquitos,nauta,lancha,bajada,creciente,100.95,7.75
+iquitos,nauta,lancha,bajada,vaciante,101.57,8.34
+iquitos,nauta,rapido,surcada,creciente,99.69,2.78
+iquitos,nauta,rapido,surcada,vaciante,98.87,3.36
+iquitos,nauta,rapido,bajada,creciente,98.11,3.55
+iquitos,nauta,rapido,bajada,vaciante,100.6,4.37
+iquitos,nauta,ferry,surcada,creciente,98.88,6.89
+iquitos,nauta,ferry,surcada,vaciante,101.24,7.54
+iquitos,nauta,ferry,bajada,creciente,101.22,9.09
+iquitos,nauta,ferry,bajada,vaciante,99.36,9.6
+nauta,iquitos,lancha,surcada,creciente,101.83,5.9
+nauta,iquitos,lancha,surcada,vaciante,98.37,6.35
+nauta,iquitos,lancha,bajada,creciente,101.39,7.71
+nauta,iquitos,lancha,bajada,vaciante,101.23,8.98
+nauta,iquitos,rapido,surcada,creciente,100.14,3.12
+nauta,iquitos,rapido,surcada,vaciante,99.51,3.4
+nauta,iquitos,rapido,bajada,creciente,101.32,3.86
+nauta,iquitos,rapido,bajada,vaciante,101.45,4.42
+nauta,iquitos,ferry,surcada,creciente,100.82,6.57
+nauta,iquitos,ferry,surcada,vaciante,98.91,7.63
+nauta,iquitos,ferry,bajada,creciente,98.32,8.34
+nauta,iquitos,ferry,bajada,vaciante,98.4,9.65
+iquitos,requena,lancha,surcada,creciente,157.85,9.17
+iquitos,requena,lancha,surcada,vaciante,156.18,10.23
+iquitos,requena,lancha,bajada,creciente,155.54,12.3
+iquitos,requena,lancha,bajada,vaciante,157.93,13.82
+iquitos,requena,rapido,surcada,creciente,154.93,4.7
+iquitos,requena,rapido,surcada,vaciante,154.89,5.18
+iquitos,requena,rapido,bajada,creciente,160.07,6.12
+iquitos,requena,rapido,bajada,vaciante,157.36,6.94
+iquitos,requena,ferry,surcada,creciente,159.15,11.33
+iquitos,requena,ferry,surcada,vaciante,155.3,11.6
+iquitos,requena,ferry,bajada,creciente,155.84,13.28
+iquitos,requena,ferry,bajada,vaciante,155.18,16.46
+requena,iquitos,lancha,surcada,creciente,159.36,9.2
+requena,iquitos,lancha,surcada,vaciante,157.98,10.58
+requena,iquitos,lancha,bajada,creciente,159.6,11.94
+requena,iquitos,lancha,bajada,vaciante,155.52,13.02
+requena,iquitos,rapido,surcada,creciente,157.39,4.51
+requena,iquitos,rapido,surcada,vaciante,157.53,5.6
+requena,iquitos,rapido,bajada,creciente,156.37,5.68
+requena,iquitos,rapido,bajada,vaciante,160.12,6.92
+requena,iquitos,ferry,surcada,creciente,154.43,10.06
+requena,iquitos,ferry,surcada,vaciante,154.55,12.42
+requena,iquitos,ferry,bajada,creciente,158.83,13.8
+requena,iquitos,ferry,bajada,vaciante,154.26,15.32
+iquitos,contamana,lancha,surcada,creciente,458.93,27.2
+iquitos,contamana,lancha,surcada,vaciante,458.48,32.45
+iquitos,contamana,lancha,bajada,creciente,441.21,34.04
+iquitos,contamana,lancha,bajada,vaciante,453.27,39.31
+iquitos,contamana,rapido,surcada,creciente,445.8,13.39
+iquitos,contamana,rapido,surcada,vaciante,443.01,14.91
+iquitos,contamana,rapido,bajada,creciente,449.17,17.8
+iquitos,contamana,rapido,bajada,vaciante,456.77,19.16
+iquitos,contamana,ferry,surcada,creciente,450.01,29.81
+iquitos,contamana,ferry,surcada,vaciante,457.43,37.82
+iquitos,contamana,ferry,bajada,creciente,446.37,39.79
+iquitos,contamana,ferry,bajada,vaciante,451.96,43.63
+contamana,iquitos,lancha,surcada,creciente,454.73,26.98
+contamana,iquitos,lancha,surcada,vaciante,455.02,30.98
+contamana,iquitos,lancha,bajada,creciente,441.01,32.45
+contamana,iquitos,lancha,bajada,vaciante,441.35,40.07
+contamana,iquitos,rapido,surcada,creciente,456.82,14.02
+contamana,iquitos,rapido,surcada,vaciante,446.54,14.34
+contamana,iquitos,rapido,bajada,creciente,456.8,18.09
+contamana,iquitos,rapido,bajada,vaciante,442.54,19.07
+contamana,iquitos,ferry,surcada,creciente,442.25,31.42
+contamana,iquitos,ferry,surcada,vaciante,454.79,34.39
+contamana,iquitos,ferry,bajada,creciente,449.56,39.65
+contamana,iquitos,ferry,bajada,vaciante,445.77,46.91
+iquitos,yurimaguas,lancha,surcada,creciente,618.09,35.24
+iquitos,yurimaguas,lancha,surcada,vaciante,620.97,43.29
+iquitos,yurimaguas,lancha,bajada,creciente,612.59,45.0
+iquitos,yurimaguas,lancha,bajada,vaciante,632.28,55.58
+iquitos,yurimaguas,rapido,surcada,creciente,618.46,18.3
+iquitos,yurimaguas,rapido,surcada,vaciante,610.6,20.03
+iquitos,yurimaguas,rapido,bajada,creciente,615.98,23.39
+iquitos,yurimaguas,rapido,bajada,vaciante,613.31,25.59
+iquitos,yurimaguas,ferry,surcada,creciente,609.36,42.64
+iquitos,yurimaguas,ferry,surcada,vaciante,613.28,50.91
+iquitos,yurimaguas,ferry,bajada,creciente,628.92,52.31
+iquitos,yurimaguas,ferry,bajada,vaciante,613.5,63.06
+yurimaguas,iquitos,lancha,surcada,creciente,612.91,34.6
+yurimaguas,iquitos,lancha,surcada,vaciante,630.8,43.16
+yurimaguas,iquitos,lancha,bajada,creciente,619.32,48.14
+yurimaguas,iquitos,lancha,bajada,vaciante,627.63,52.18
+yurimaguas,iquitos,rapido,surcada,creciente,610.0,17.86
+yurimaguas,iquitos,rapido,surcada,vaciante,618.1,20.89
+yurimaguas,iquitos,rapido,bajada,creciente,625.68,24.0
+yurimaguas,iquitos,rapido,bajada,vaciante,632.01,25.97
+yurimaguas,iquitos,ferry,surcada,creciente,617.59,41.73
+yurimaguas,iquitos,ferry,surcada,vaciante,628.97,48.28
+yurimaguas,iquitos,ferry,bajada,creciente,612.32,53.36
+yurimaguas,iquitos,ferry,bajada,vaciante,618.06,60.61
+iquitos,santa rosa,lancha,surcada,creciente,321.75,19.96
+iquitos,santa rosa,lancha,surcada,vaciante,324.26,22.95
+iquitos,santa rosa,lancha,bajada,creciente,325.65,23.16
+iquitos,santa rosa,lancha,bajada,vaciante,331.49,29.78
+iquitos,santa rosa,rapido,surcada,creciente,331.1,10.28
+iquitos,santa rosa,rapido,surcada,vaciante,329.53,10.73
+iquitos,santa rosa,rapido,bajada,creciente,324.81,11.79
+iquitos,santa rosa,rapido,bajada,vaciante,323.71,13.24
+iquitos,santa rosa,ferry,surcada,creciente,323.43,23.58
+iquitos,santa rosa,ferry,surcada,vaciante,321.95,26.35
+iquitos,santa rosa,ferry,bajada,creciente,324.42,28.18
+iquitos,santa rosa,ferry,bajada,vaciante,330.95,35.32
+santa rosa,iquitos,lancha,surcada,creciente,325.72,19.74
+santa rosa,iquitos,lancha,surcada,vaciante,320.51,21.22
+santa rosa,iquitos,lancha,bajada,creciente,331.09,25.12
+santa rosa,iquitos,lancha,bajada,vaciante,325.55,28.95
+santa rosa,iquitos,rapido,surcada,creciente,319.24,9.52
+santa rosa,iquitos,rapido,surcada,vaciante,325.04,11.49
+santa rosa,iquitos,rapido,bajada,creciente,320.55,12.71
+santa rosa,iquitos,rapido,bajada,vaciante,319.54,13.28
+santa rosa,iquitos,ferry,surcada,creciente,326.24,22.95
+santa rosa,iquitos,ferry,surcada,vaciante,321.56,24.29
+santa rosa,iquitos,ferry,bajada,creciente,330.07,28.06
+santa rosa,iquitos,ferry,bajada,vaciante,326.23,33.34
+iquitos,nauta,lancha,surcada,creciente,99.68,5.95
+iquitos,nauta,lancha,surcada,vaciante,100.09,7.15
+iquitos,nauta,lancha,bajada,creciente,98.82,7.62
+iquitos,nauta,lancha,bajada,vaciante,98.95,8.44
+iquitos,nauta,rapido,surcada,creciente,100.69,2.9
+iquitos,nauta,rapido,surcada,vaciante,99.26,3.47
+iquitos,nauta,rapido,bajada,creciente,98.29,3.68
+iquitos,nauta,rapido,bajada,vaciante,101.99,4.67
+iquitos,nauta,ferry,surcada,creciente,98.29,6.54
+iquitos,nauta,ferry,surcada,vaciante,99.06,8.25
+iquitos,nauta,ferry,bajada,creciente,101.52,9.31
+iquitos,nauta,ferry,bajada,vaciante,99.48,9.61
+nauta,iquitos,lancha,surcada,creciente,101.33,6.13
+nauta,iquitos,lancha,surcada,vaciante,100.45,7.21
+nauta,iquitos,lancha,bajada,creciente,100.62,7.12
+nauta,iquitos,lancha,bajada,vaciante,101.27,8.53
+nauta,iquitos,rapido,surcada,creciente,100.65,3.13
+nauta,iquitos,rapido,surcada,vaciante,98.54,3.19
+nauta,iquitos,rapido,bajada,creciente,98.43,3.72
+nauta,iquitos,rapido,bajada,vaciante,99.09,4.33
+nauta,iquitos,ferry,surcada,creciente,100.87,6.7
+nauta,iquitos,ferry,surcada,vaciante,100.54,7.73
+nauta,iquitos,ferry,bajada,creciente,99.95,9.19
+nauta,iquitos,ferry,bajada,vaciante,101.38,9.71
+iquitos,requena,lancha,surcada,creciente,156.52,9.0
+iquitos,requena,lancha,surcada,vaciante,153.88,10.78
+iquitos,requena,lancha,bajada,creciente,157.86,11.53
+iquitos,requena,lancha,bajada,vaciante,158.51,13.77
+iquitos,requena,rapido,surcada,creciente,156.55,4.35
+iquitos,requena,rapido,surcada,vaciante,154.33,5.48
+iquitos,requena,rapido,bajada,creciente,159.54,6.03
+iquitos,requena,rapido,bajada,vaciante,159.1,6.94
+iquitos,requena,ferry,surcada,creciente,154.79,10.19
+iquitos,requena,ferry,surcada,vaciante,155.8,12.92
+iquitos,requena,ferry,bajada,creciente,158.86,14.53
+iquitos,requena,ferry,bajada,vaciante,159.51,15.51
+requena,iquitos,lancha,surcada,creciente,155.43,8.74
+requena,iquitos,lancha,surcada,vaciante,158.76,11.27
+requena,iquitos,lancha,bajada,creciente,156.41,11.93
+requena,iquitos,lancha,bajada,vaciante,154.83,14.06
+requena,iquitos,rapido,surcada,creciente,159.29,4.97
+requena,iquitos,rapido,surcada,vaciante,158.95,5.64
+requena,iquitos,rapido,bajada,creciente,154.02,5.95
+requena,iquitos,rapido,bajada,vaciante,155.95,7.08
+requena,iquitos,ferry,surcada,creciente,158.9,11.43
+requena,iquitos,ferry,surcada,vaciante,158.95,12.23
+requena,iquitos,ferry,bajada,creciente,158.8,13.27
+requena,iquitos,ferry,bajada,vaciante,159.34,16.74
+iquitos,contamana,lancha,surcada,creciente,445.0,27.28
+iquitos,contamana,lancha,surcada,vaciante,449.29,29.77
+iquitos,contamana,lancha,bajada,creciente,455.32,33.1
+iquitos,contamana,lancha,bajada,vaciante,441.43,36.71
+iquitos,contamana,rapido,surcada,creciente,446.91,13.77
+iquitos,contamana,rapido,surcada,vaciante,458.4,15.14
+iquitos,contamana,rapido,bajada,creciente,452.55,16.8
+iquitos,contamana,rapido,bajada,vaciante,458.66,19.89
+iquitos,contamana,ferry,surcada,creciente,457.91,30.09
+iquitos,contamana,ferry,surcada,vaciante,458.47,34.89
+iquitos,contamana,ferry,bajada,creciente,458.33,39.06
+iquitos,contamana,ferry,bajada,vaciante,442.95,44.27
+contamana,iquitos,lancha,surcada,creciente,454.11,26.22
+contamana,iquitos,lancha,surcada,vaciante,451.91,30.7
+contamana,iquitos,lancha,bajada,creciente,447.93,33.97
+contamana,iquitos,lancha,bajada,vaciante,445.59,39.44
+contamana,iquitos,rapido,surcada,creciente,441.03,13.69
+contamana,iquitos,rapido,surcada,vaciante,450.69,15.69
+contamana,iquitos,rapido,bajada,creciente,454.36,17.42
+contamana,iquitos,rapido,bajada,vaciante,447.56,18.33
+contamana,iquitos,ferry,surcada,creciente,452.96,30.57
+contamana,iquitos,ferry,surcada,vaciante,446.65,36.83
+contamana,iquitos,ferry,bajada,creciente,453.96,38.85
+contamana,iquitos,ferry,bajada,vaciante,446.57,44.49
+iquitos,yurimaguas,lancha,surcada,creciente,617.58,35.57
+iquitos,yurimaguas,lancha,surcada,vaciante,610.76,41.04
+iquitos,yurimaguas,lancha,bajada,creciente,630.92,48.43
+iquitos,yurimaguas,lancha,bajada,vaciante,629.99,55.15
+iquitos,yurimaguas,rapido,surcada,creciente,615.06,18.26
+iquitos,yurimaguas,rapido,surcada,vaciante,607.61,20.08
+iquitos,yurimaguas,rapido,bajada,creciente,618.26,23.46
+iquitos,yurimaguas,rapido,bajada,vaciante,623.84,26.82
+iquitos,yurimaguas,ferry,surcada,creciente,618.57,41.15
+iquitos,yurimaguas,ferry,surcada,vaciante,619.34,51.38
+iquitos,yurimaguas,ferry,bajada,creciente,627.34,52.83
+iquitos,yurimaguas,ferry,bajada,vaciante,609.7,61.54
+yurimaguas,iquitos,lancha,surcada,creciente,623.3,36.08
+yurimaguas,iquitos,lancha,surcada,vaciante,627.9,43.88
+yurimaguas,iquitos,lancha,bajada,creciente,624.29,45.37
+yurimaguas,iquitos,lancha,bajada,vaciante,612.54,49.87
+yurimaguas,iquitos,rapido,surcada,creciente,613.67,18.07
+yurimaguas,iquitos,rapido,surcada,vaciante,628.67,20.23
+yurimaguas,iquitos,rapido,bajada,creciente,617.88,23.58
+yurimaguas,iquitos,rapido,bajada,vaciante,612.42,27.06
+yurimaguas,iquitos,ferry,surcada,creciente,619.86,41.39
+yurimaguas,iquitos,ferry,surcada,vaciante,623.87,46.45
+yurimaguas,iquitos,ferry,bajada,creciente,626.22,56.69
+yurimaguas,iquitos,ferry,bajada,vaciante,610.24,60.92
+iquitos,santa rosa,lancha,surcada,creciente,320.79,19.98
+iquitos,santa rosa,lancha,surcada,vaciante,325.23,20.87
+iquitos,santa rosa,lancha,bajada,creciente,321.74,25.19
+iquitos,santa rosa,lancha,bajada,vaciante,324.43,29.03
+iquitos,santa rosa,rapido,surcada,creciente,327.18,10.23
+iquitos,santa rosa,rapido,surcada,vaciante,326.24,11.66
+iquitos,santa rosa,rapido,bajada,creciente,330.09,12.57
+iquitos,santa rosa,rapido,bajada,vaciante,327.85,14.16
+iquitos,santa rosa,ferry,surcada,creciente,329.3,22.82
+iquitos,santa rosa,ferry,surcada,vaciante,330.16,26.9
+iquitos,santa rosa,ferry,bajada,creciente,324.67,27.65
+iquitos,santa rosa,ferry,bajada,vaciante,321.71,32.95
+santa rosa,iquitos,lancha,surcada,creciente,328.46,19.45
+santa rosa,iquitos,lancha,surcada,vaciante,326.65,21.56
+santa rosa,iquitos,lancha,bajada,creciente,319.51,23.4
+santa rosa,iquitos,lancha,bajada,vaciante,322.03,27.21
+santa rosa,iquitos,rapido,surcada,creciente,325.52,9.19
+santa rosa,iquitos,rapido,surcada,vaciante,321.51,11.16
+santa rosa,iquitos,rapido,bajada,creciente,327.68,11.67
+santa rosa,iquitos,rapido,bajada,vaciante,323.8,14.05
+santa rosa,iquitos,ferry,surcada,creciente,323.91,21.53
+santa rosa,iquitos,ferry,surcada,vaciante,323.96,26.89
+santa rosa,iquitos,ferry,bajada,creciente,326.09,29.26
+santa rosa,iquitos,ferry,bajada,vaciante,329.64,34.27
+iquitos,nauta,lancha,surcada,creciente,99.52,5.53
+iquitos,nauta,lancha,surcada,vaciante,99.41,6.95
+iquitos,nauta,lancha,bajada,creciente,101.41,8.04
+iquitos,nauta,lancha,bajada,vaciante,99.68,8.86
+iquitos,nauta,rapido,surcada,creciente,100.18,2.99
+iquitos,nauta,rapido,surcada,vaciante,98.88,3.24
+iquitos,nauta,rapido,bajada,creciente,99.74,3.54
+iquitos,nauta,rapido,bajada,vaciante,99.34,4.38
+iquitos,nauta,ferry,surcada,creciente,99.62,6.59
+iquitos,nauta,ferry,surcada,vaciante,99.87,7.55
+iquitos,nauta,ferry,bajada,creciente,100.49,8.31
+iquitos,nauta,ferry,bajada,vaciante,99.58,10.11
+nauta,iquitos,lancha,surcada,creciente,98.11,5.89
+nauta,iquitos,lancha,surcada,vaciante,98.54,6.66
+nauta,iquitos,lancha,bajada,creciente,98.2,7.27
+nauta,iquitos,lancha,bajada,vaciante,98.85,8.36
+nauta,iquitos,rapido,surcada,creciente,101.04,2.94
+nauta,iquitos,rapido,surcada,vaciante,101.01,3.56
+nauta,iquitos,rapido,bajada,creciente,99.01,3.53
+nauta,iquitos,rapido,bajada,vaciante,98.08,4.25
+nauta,iquitos,ferry,surcada,creciente,102.0,6.9
+nauta,iquitos,ferry,surcada,vaciante,100.6,8.23
+nauta,iquitos,ferry,bajada,creciente,100.61,9.09
+nauta,iquitos,ferry,bajada,vaciante,101.8,9.89
+iquitos,requena,lancha,surcada,creciente,153.99,8.71
+iquitos,requena,lancha,surcada,vaciante,154.65,10.71
+iquitos,requena,lancha,bajada,creciente,157.4,11.43
+iquitos,requena,lancha,bajada,vaciante,158.25,14.1
+iquitos,requena,rapido,surcada,creciente,154.91,4.63
+iquitos,requena,rapido,surcada,vaciante,158.56,5.13
+iquitos,requena,rapido,bajada,creciente,159.01,6.31
+iquitos,requena,rapido,bajada,vaciante,154.54,6.29
+iquitos,requena,ferry,surcada,creciente,155.82,10.96
+iquitos,requena,ferry,surcada,vaciante,159.88,12.5
+iquitos,requena,ferry,bajada,creciente,158.35,13.18
+iquitos,requena,ferry,bajada,vaciante,158.2,16.18
+requena,iquitos,lancha,surcada,creciente,154.5,9.42
+requena,iquitos,lancha,surcada,vaciante,159.2,10.93
+requena,iquitos,lancha,bajada,creciente,154.62,12.3
+requena,iquitos,lancha,bajada,vaciante,158.77,13.46
+requena,iquitos,rapido,surcada,creciente,156.55,4.55
+requena,iquitos,rapido,surcada,vaciante,157.04,5.23
+requena,iquitos,rapido,bajada,creciente,159.2,6.21
+requena,iquitos,rapido,bajada,vaciante,154.52,7.04
+requena,iquitos,ferry,surcada,creciente,157.85,11.3
+requena,iquitos,ferry,surcada,vaciante,158.3,12.43
+requena,iquitos,ferry,bajada,creciente,158.47,14.67
+requena,iquitos,ferry,bajada,vaciante,155.56,16.25
+iquitos,contamana,lancha,surcada,creciente,450.69,26.56
+iquitos,contamana,lancha,surcada,vaciante,448.84,31.3
+iquitos,contamana,lancha,bajada,creciente,445.83,34.92
+iquitos,contamana,lancha,bajada,vaciante,455.95,37.42
+iquitos,contamana,rapido,surcada,creciente,456.87,13.07
+iquitos,contamana,rapido,surcada,vaciante,449.36,15.45
+iquitos,contamana,rapido,bajada,creciente,447.82,15.88
+iquitos,contamana,rapido,bajada,vaciante,456.32,18.95
+iquitos,contamana,ferry,surcada,creciente,444.82,31.74
+iquitos,contamana,ferry,surcada,vaciante,447.13,37.01
+iquitos,contamana,ferry,bajada,creciente,453.62,38.71
+iquitos,contamana,ferry,bajada,vaciante,441.18,46.84

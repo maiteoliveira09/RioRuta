@@ -1,0 +1,202 @@
+{
+  "version": "1.0",
+  "mae_test": 0.7533,
+  "mae_base": 11.3169,
+  "filas": 300,
+  "filas_prueba": 60,
+  "rutas_entrenamiento": [
+    [
+      "contamana",
+      "iquitos"
+    ],
+    [
+      "iquitos",
+      "contamana"
+    ],
+    [
+      "iquitos",
+      "nauta"
+    ],
+    [
+      "iquitos",
+      "requena"
+    ],
+    [
+      "iquitos",
+      "santa rosa"
+    ],
+    [
+      "iquitos",
+      "yurimaguas"
+    ],
+    [
+      "nauta",
+      "iquitos"
+    ],
+    [
+      "requena",
+      "iquitos"
+    ],
+    [
+      "santa rosa",
+      "iquitos"
+    ],
+    [
+      "yurimaguas",
+      "iquitos"
+    ]
+  ],
+  "combinaciones_entrenamiento": [
+    {
+      "origen": "contamana",
+      "destino": "iquitos",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "contamana",
+      "destino": "iquitos",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "contamana",
+      "destino": "iquitos",
+      "tipo_embarcacion": "rapido"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "contamana",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "contamana",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "contamana",
+      "tipo_embarcacion": "rapido"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "nauta",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "nauta",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "nauta",
+      "tipo_embarcacion": "rapido"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "requena",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "requena",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "requena",
+      "tipo_embarcacion": "rapido"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "santa rosa",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "santa rosa",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "santa rosa",
+      "tipo_embarcacion": "rapido"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "yurimaguas",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "yurimaguas",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "iquitos",
+      "destino": "yurimaguas",
+      "tipo_embarcacion": "rapido"
+    },
+    {
+      "origen": "nauta",
+      "destino": "iquitos",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "nauta",
+      "destino": "iquitos",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "nauta",
+      "destino": "iquitos",
+      "tipo_embarcacion": "rapido"
+    },
+    {
+      "origen": "requena",
+      "destino": "iquitos",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "requena",
+      "destino": "iquitos",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "requena",
+      "destino": "iquitos",
+      "tipo_embarcacion": "rapido"
+    },
+    {
+      "origen": "santa rosa",
+      "destino": "iquitos",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "santa rosa",
+      "destino": "iquitos",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "santa rosa",
+      "destino": "iquitos",
+      "tipo_embarcacion": "rapido"
+    },
+    {
+      "origen": "yurimaguas",
+      "destino": "iquitos",
+      "tipo_embarcacion": "ferry"
+    },
+    {
+      "origen": "yurimaguas",
+      "destino": "iquitos",
+      "tipo_embarcacion": "lancha"
+    },
+    {
+      "origen": "yurimaguas",
+      "destino": "iquitos",
+      "tipo_embarcacion": "rapido"
+    }
+  ],
+  "origen_datos": "Datos sintéticos de demostración; no son viajes reales."
+}

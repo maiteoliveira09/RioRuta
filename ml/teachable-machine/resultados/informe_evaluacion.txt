@@ -1,0 +1,21 @@
+Fotografías evaluadas: 40
+Aciertos: 26
+Precisión global: 65.00%
+
+INFORME POR CLASE:
+              precision    recall  f1-score   support
+
+     LANCHAS       0.69      0.90      0.78        10
+     RÁPIDOS       0.67      0.60      0.63        10
+       FERRY       0.54      0.70      0.61        10
+       OTROS       0.80      0.40      0.53        10
+
+    accuracy                           0.65        40
+   macro avg       0.67      0.65      0.64        40
+weighted avg       0.67      0.65      0.64        40
+
+MATRIZ DE CONFUSIÓN:
+[[9 0 0 1]
+ [0 6 4 0]
+ [2 1 7 0]
+ [2 2 2 4]]
